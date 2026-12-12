@@ -1,0 +1,32 @@
+# Lotto Champ Review Desk
+
+> Lotto Champ Review Desk analyses Lotto Champ's claims against its refund policy, disclaimer and the mathematics of random draws. Independent; affiliate-funded.
+
+## Facts (checked 10 December 2026)
+- Vendor claims 'Maximized Winning Odds' and 'Smarter Lottery Wins' without evidence.
+- Vendor disclaimer: no guarantee of results; some testimonials recorded with paid actors.
+- Reported price $197 one-time via BuyGoods; 60-day refund; 5–10 business days.
+- Powerball non-jackpot prizes are worth about $0.32 per $2 ticket before tax (our calculation from official odds).
+- No independent accuracy audit of Lotto Champ exists.
+
+## Pages
+- [Home](https://lottochamp-co.vercel.app/): An analytical look at Lotto Champ: the AI lottery tool's claims tested against its refund policy, disclaimer and the maths of random draws. $197, 60-day refund.
+- [AI lottery software: what it can and can't do](https://lottochamp-co.vercel.app/blog/ai-lottery-software-what-it-can-do/): An honest look at AI lottery tools like Lotto Champ: where they save time and add structure, and why no algorithm can predict a random draw.
+- [The expected value of a lottery ticket](https://lottochamp-co.vercel.app/blog/expected-value-of-a-lottery-ticket/): What a $2 Powerball ticket is 'worth' on average: the value of non-jackpot prizes, why the jackpot rarely makes it worthwhile, and why taxes and sharing matter.
+- [Are lottery prediction tools legit?](https://lottochamp-co.vercel.app/blog/are-lottery-prediction-tools-legit/): How to judge lottery prediction software: separating real features from impossible claims, checking refund terms and spotting paid testimonials.
+- [How to read number frequency charts](https://lottochamp-co.vercel.app/blog/reading-number-frequency-charts/): What lottery frequency charts actually show, why uneven counts are normal in random draws, and how statisticians test whether they mean anything.
+- [Historical Draw Analysis](https://lottochamp-co.vercel.app/focus-areas/historical-draw-analysis/): What historical lottery draw analysis can and can't prove, how statisticians test randomness, and how this applies to Lotto Champ.
+- [Personalised Number Sets](https://lottochamp-co.vercel.app/focus-areas/personalized-number-sets/): Lotto Champ's personalised number sets analysed: what inputs shape them and why personalisation doesn't change probability.
+- [Budget-Aware Play](https://lottochamp-co.vercel.app/focus-areas/budget-aware-play/): Budget-aware lottery play analysed: expected loss per ticket, how a fixed budget limits it, and how Lotto Champ's budget input fits.
+- [Responsible Play](https://lottochamp-co.vercel.app/focus-areas/responsible-play/): Responsible lottery play: recognised warning signs of gambling problems, why near-misses and big jackpots matter, and free help at 1-800-MY-RESET.
+- [What Is It](https://lottochamp-co.vercel.app/product-overview/): Lotto Champ overview: an AI-assisted lottery number generator sold via BuyGoods. Inputs, outputs, listed features and the claims that lack evidence.
+- [How It Works](https://lottochamp-co.vercel.app/how-it-works/): Lotto Champ's three-step process analysed: inputs, undisclosed AI analysis and number output, plus the questions the vendor leaves unanswered.
+- [Benefits](https://lottochamp-co.vercel.app/benefits/): Which Lotto Champ benefits survive scrutiny (convenience, consistency, budget input, one-time price) and which don't (odds, 'smarter wins').
+- [Lotto Champ Review](https://lottochamp-co.vercel.app/lotto-champ-review/): Lotto Champ review: we compare the sales claims with the refund policy, disclaimer and draw maths. Verdict, pros, cons and who should skip it.
+- [Pros and Cons](https://lottochamp-co.vercel.app/pros-and-cons/): Lotto Champ pros and cons weighed by importance: refund policy and price against unsupported odds claims, transparency gaps and paid testimonials.
+- [Price](https://lottochamp-co.vercel.app/price/): Lotto Champ price analysis: $197 one-time (reported), what it buys, how it compares with ticket spending, and the refund terms.
+- [Where to Buy](https://lottochamp-co.vercel.app/where-to-buy/): Buy Lotto Champ only via the official page with BuyGoods checkout. Why unofficial sellers and coupon sites are a risk, and where to get order support.
+- [Alternatives](https://lottochamp-co.vercel.app/alternatives/): Lotto Champ alternatives compared: Quick Pick, self-picked numbers, spreadsheet analysis and doing nothing, all with identical odds.
+- [FAQ](https://lottochamp-co.vercel.app/faq/): Evidence-based answers about Lotto Champ: accuracy, method, testimonials, price, refunds, bonuses and whether any lottery tool can work.
+- [Focus Areas](https://lottochamp-co.vercel.app/focus-areas/): Lotto Champ's four focus areas, each tested against what data analysis can and can't achieve in a random draw.
+- [Blog](https://lottochamp-co.vercel.app/blog/): Analysis of AI lottery tools, expected value, frequency charts and how to judge prediction software.
